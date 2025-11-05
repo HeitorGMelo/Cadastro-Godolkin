@@ -1,0 +1,118 @@
+/*FORMULÁRIO*/
+#textForm{
+    text-align: center;
+    width: 28vw;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    margin: 1% auto;
+}
+#formPai{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    width: 60vw;
+    height: 75vh;
+    margin: auto;
+}
+#formPai form{
+    display: flex;
+    flex-direction: column;
+}
+
+/*FORMULÁRIO INPUT*/
+.input {
+  height:6vh;
+  width: 35vw;  
+  margin-top: 2%;
+  font-family: -apple-system,BlinkMacSystemFont,"Segoe UI","Roboto","Oxygen","Ubuntu","Cantarell","Fira Sans","Droid Sans","Helvetica Neue",sans-serif;
+  font-weight: 500;
+  font-size: 1vw;
+  color: #ffffff;
+  background-color: #09025300;
+  box-shadow: 0 0 .4vw rgba(0, 0, 0, 0.5), 0 0 0 .15vw transparent;
+  border-radius: 0.4vw;
+  border: none;
+  outline: none;
+  padding: 0.4vw;
+  transition: .4s;
+  border:solid 1px var(--darkest-gold);
+}
+.input:hover {
+  box-shadow: 0 0 10px 0.5vw rgba(0, 0, 0, 0.395);
+}
+.input::placeholder{
+    color: rgba(255, 255, 255, 0.313);
+}
+#formPai h4{
+    margin: 2%;
+    color: white;
+}
+
+/*FORM BUTTONS*/
+#buttonsPai{
+    justify-content: center;
+    display: flex;
+    width: 100%;
+    height: 25vh
+}
+.button{
+    justify-content: center;
+    display: flex;
+    border: solid 3px var(--gold);
+    margin: 5%;
+    width: 10vw;
+    height: 10vw;
+    border-radius: 50%;
+    background-color: #00000036;
+}
+.button img{
+    width: 25%;
+}
+.button:hover{
+    transition: 0.1s ease-in-out;
+    cursor: pointer;
+    background-color: #0000008e;
+}
+#buttonPai{
+    justify-content: center;
+    display: flex;
+}
+/*==============Responsividade============*/
+@media(max-width:768px){
+#textForm{
+    width: 75vw;
+}
+#textForm h1{
+    font-size: large;
+}
+#textForm h3{
+    font-size: small;
+}
+#formPai{
+    width: 95vw;
+}
+#form{
+    align-items: center;
+    width: 100%;
+}
+.input{
+    font-size: small;
+    width: 100%;
+}
+.input::placeholder{
+    font-size: small;
+    color: rgba(255, 255, 255, 0.313);
+}
+#birth{
+    font-size: small;
+    color: rgba(255, 255, 255, 0.313);
+}
+#buttonPai{
+    width: 50%;
+    height: 20%;
+}
+#buttonPai button{
+    width: 55vw;
+    height: 9vh;
+}}

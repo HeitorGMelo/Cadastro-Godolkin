@@ -1,0 +1,70 @@
+
+#loadPai{
+    background-color: transparent;
+    display: flex;
+}
+#loadPai img{ 
+    margin-left: 1%;
+    align-self: center;
+    width: 2vw;
+}
+#loadFilho{
+    border-radius: 25px;
+    background-color: var(--darkest-gold);
+    width: 100%;
+    height: 100%;
+}
+.texto h2{ 
+    color: white;
+    text-align: center;
+    margin: auto;
+    width: 40vw;
+    display: flex;
+    justify-content: center;
+    font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#fichaFinal{
+    background-color: rgba(0, 0, 0, 0.441);
+    border: 2px solid var(--gold);
+    margin-top: 50%;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    width: 50vw;
+}
+#fichaFinal legend{
+    margin-left: 5%;
+    color: var(--gold);
+    
+}   
+#fichaFinal div{
+    margin-left: 8%;
+}
+#fichaFinal em{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow';
+}
+div span{
+
+    color: white;
+    display: flex;
+    align-items: center;
+    h5{
+        margin-left: 1%;
+    }
+}
+
+@media(max-width:768px){ 
+    .texto h2{
+        margin: 10% auto;
+        width: 80vw;
+        font-size: large;
+    }
+    h3{
+        margin-top: 5%;
+        width: 85vw;
+    }
+    #fichaFinal{
+        border-radius: 3%;
+        border: transparent;
+    }
+}

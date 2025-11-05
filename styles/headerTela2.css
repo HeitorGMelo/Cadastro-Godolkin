@@ -1,0 +1,46 @@
+header{
+    display: flex;
+    flex-direction: column;
+    
+}
+header #headerIcon{
+    margin: 1% auto;
+    width: 2vw;
+}
+#headerIcon:hover{
+    filter: drop-shadow(1px 1px 1px rgb(0, 0, 0));
+    cursor: pointer;
+}
+#headerLogo{
+    margin: auto;
+}
+#loadPai{
+    border-radius: 25px;
+    margin:  1% auto;
+    width: 25vw;
+    height: 1vh;
+    background-color: var(--gold);
+}
+#loadFilho{
+    border-radius: 25px;
+    background-color: var(--darkest-gold);
+    width: 50%;
+    height: 100%;
+}
+
+/*==============Responsividade============*/
+@media(max-width:768px){
+  header #headerIcon{
+    width: 6vw;
+  } 
+  #headerLogo{
+    width: 60vw;
+  }
+  #loadPai{
+    width: 50vw;
+    height: 0.5vh;
+  }
+  #textForm h2{
+    font-size: medium;
+  }
+}

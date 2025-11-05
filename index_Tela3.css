@@ -1,0 +1,46 @@
+#form button{
+    border-radius: 5px;
+    margin-bottom: 2%;
+    border-color: #ab8835;
+    background-color: #0a182f;  
+    display: flex;
+}
+
+#form button img{
+    width: 5vh;
+    align-self: center;
+    text-align: center;
+}
+#form button:hover{
+    cursor: pointer;
+    background-color: #060e1b;
+}
+.objetivos{ 
+    justify-content: space-between;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    color: #ab8835;
+}
+.objetivos h4{
+  margin: auto;
+  display: flex;
+  text-align: center;
+  align-self: center;
+  color: #0a182f;
+}
+#loadFilho{
+    border-radius: 25px;
+    background-color: var(--darkest-gold);
+    width: 75%;
+    height: 100%;
+}
+/*==============Responsividade============*/
+@media(max-width:768px){
+    #textForm h2{
+        font-size: smaller;
+    }
+    #form button{
+        width: 90vw;
+    }
+}

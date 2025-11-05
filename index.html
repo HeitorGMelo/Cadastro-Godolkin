@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário De Matrícula Godolkin</title>
+</head>
+<body>
+<!--HEADER & LOAD-->
+    <main>
+        <header class="header">
+            <img id="headerIcon" src="styles/src/icone/i icone.svg" alt="Icone de i" onclick="aviso()">
+            <img id="headerLogo" src="styles/src/Logo.svg" alt="Logo da Godolkin">
+            <div id="loadPai">
+                <div id="loadFilho"></div>
+            </div>
+        </header>
+
+<!--Formulário-->
+        <div id="textForm">
+            <h1>Formulário de matricula Godolkin</h1>
+            <h3>Coloque seu nome, telefone, e-mail e idade para continuar com cadastro</h3>
+        </div>
+
+        <div id="formPai">
+            <form id="form">
+                <input type="text" id="name" class="input" placeholder="Seu Nome" required>
+
+                <input type="text" id="hero_name" class="input" placeholder="Seu Nome de Herói" required>
+
+                <input type="email" id="e-mail" class="input" placeholder="Seu E-mail Profissional" required>
+
+                <input type="date" id="birth" class="input" required>
+
+                <textarea id="power" placeholder="Descreva o seu Poder" class="input" maxlength="150" style="resize: none; height: 25vh;" required></textarea>
+
+                <h4>sexo:</h4>
+
+                <div id="buttonPai">
+                    <button class="button" type="submit" onclick="masculino()">
+                        <img src="styles/src/Masculino.svg" alt="Símbolo masculino">
+                    </button>
+                     <button class="button" type="submit" onclick="feminino()">
+                        <img src="styles/src/Feminino.svg" alt="Símbolo feminino">
+                    </button>  
+                </div> 
+            </form> 
+        </div> 
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>

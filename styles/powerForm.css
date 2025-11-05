@@ -1,0 +1,49 @@
+#powerForm{
+    display: flex;
+    justify-content: center;
+}
+.radioWrapper{
+    width: 50vw;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.radioInner{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+ 
+    
+    img{
+        width: 8vw;
+    }
+    h6{
+        color: var(--gold);
+    }
+}
+.radioInner:hover{
+    filter: brightness(80%);
+    cursor: pointer;
+
+    h6{
+        filter: brightness(80%);
+    }
+}
+
+/*==============Responsividade============*/
+@media(max-width:768px){
+    .radioWrapper{
+        width: 80vw;
+    }
+    .radioInner{
+        margin: auto;
+        justify-content: center;
+        align-self: center;
+        img{
+            width: 20vw;
+        }
+        h6{ 
+            font-size: x-small;
+            text-align: center;
+        }
+    }
+}
